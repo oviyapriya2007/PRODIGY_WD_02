@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="grid" aria-hidden="true"></canvas>
+
+    <div id="cursorSafeZone" aria-hidden="true"></div>
+
+    <main class="page" role="main">
+      <section class="card" aria-label="Stopwatch">
+        <header class="card__header">
+          <h1 class="title">Stopwatch</h1>
+          <p class="subtitle">Task-02 • HTML + CSS + Vanilla JS</p>
+        </header>
+
+        <div class="time" aria-live="polite" aria-atomic="true">
+          <span id="timeDisplay" class="time__value">00:00:00</span>
+          <span class="time__hint">MM:SS:MS</span>
+        </div>
+
+        <div class="controls" aria-label="Stopwatch controls">
+          <button id="startBtn" class="btn btn--primary" type="button">Start</button>
+          <button id="pauseBtn" class="btn" type="button" disabled>Pause</button>
+          <button id="lapBtn" class="btn btn--ghost" type="button" disabled>Lap</button>
+          <button id="resetBtn" class="btn btn--danger" type="button">Reset</button>
+        </div>
+
+        <div class="laps" aria-label="Lap times">
+          <div class="laps__header">
+            <h2 class="laps__title">Laps</h2>
+            <button id="clearLapsBtn" class="btn btn--small" type="button" disabled>
+              Clear Laps
+            </button>
+          </div>
+
+          <ol id="lapsList" class="laps__list"></ol>
+          <p id="lapsEmpty" class="laps__empty">No laps yet. Press “Lap” while running.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
